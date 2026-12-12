@@ -1,7 +1,7 @@
 {
   "collected_on": "2026-12-12",
   "timezone": "Asia/Shanghai",
-  "selection": "累计关注度、维护状态与用途综合筛选，按用途排序",
+  "selection": "优先按工作任务适配、使用入口和配置门槛筛选，参考官方说明、维护状态与累计 Star。",
   "projects": [
     {
       "repo": "krahets/hello-algo",
@@ -102,7 +102,318 @@
       "last_push_utc": "2026-12-11T17:44:21Z",
       "archived": false,
       "source_api": "https://api.github.com/repos/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "repo": "dromara/yft-design",
+      "name": "yft-design",
+      "category": "营销",
+      "summary": "制作活动海报、产品宣传图、公众号与视频封面。",
+      "url": "https://github.com/dromara/yft-design",
+      "stars": 1688,
+      "last_push_utc": "2026-09-04T03:21:06Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/dromara/yft-design",
+      "added_on": "2026-12-12",
+      "getting_started": "在线体验，中文介绍",
+      "entry_url": "https://demo.yft.design",
+      "setup_effort": "较低",
+      "example_task": "为一次产品推广活动排一张海报，再导出图片。",
+      "conditions": "官方将 Demo 与 Pro 分开提供，功能范围以所选版本为准。",
+      "verified_sources": [
+        "https://github.com/dromara/yft-design/blob/main/README.md"
+      ]
+    },
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "name": "Marketing Skills",
+      "category": "营销",
+      "summary": "为 AI 助手提供营销策划、文案、内容策略、竞品研究等工作方法。",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "stars": 65848,
+      "last_push_utc": "2026-12-11T18:26:58Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/coreyhaines31/marketingskills",
+      "added_on": "2026-12-12",
+      "getting_started": "技能资料，需配合 AI 助手",
+      "entry_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills",
+      "setup_effort": "中等",
+      "example_task": "选择 marketing-plan、copywriting 或 content-strategy，辅助制定营销方案。",
+      "conditions": "主要为英文技能文档；需接入支持该格式的 AI 助手。",
+      "verified_sources": [
+        "https://github.com/coreyhaines31/marketingskills/blob/main/README.md"
+      ]
+    },
+    {
+      "repo": "gitroomhq/postiz-app",
+      "name": "Postiz",
+      "category": "营销",
+      "summary": "管理社交内容日历、安排发布、查看效果并进行团队协作。",
+      "url": "https://github.com/gitroomhq/postiz-app",
+      "stars": 43589,
+      "last_push_utc": "2026-12-11T15:19:16Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/gitroomhq/postiz-app",
+      "added_on": "2026-12-12",
+      "getting_started": "托管服务或自行部署",
+      "entry_url": "https://postiz.com",
+      "setup_effort": "中等至较高",
+      "example_task": "为 LinkedIn、Instagram、YouTube 等已支持平台安排一周内容。",
+      "conditions": "更适合海外社媒运营；国内平台接入需逐项确认。云服务按方案收费，自部署需要配置平台应用及授权。",
+      "verified_sources": [
+        "https://github.com/gitroomhq/postiz-app/blob/main/README.md"
+      ]
+    },
+    {
+      "repo": "nocobase/nocobase",
+      "name": "NocoBase 2（无代码版）",
+      "category": "企业经营",
+      "summary": "通过配置表单、数据表和流程，搭建客户、项目及合同台账。",
+      "url": "https://github.com/nocobase/nocobase/tree/2.0",
+      "stars": 25240,
+      "last_push_utc": "2026-12-12T05:57:53Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/nocobase/nocobase",
+      "added_on": "2026-12-12",
+      "getting_started": "先看演示，正式使用需部署和配置",
+      "entry_url": "https://nocode.nocobase.com/",
+      "setup_effort": "中等至较高",
+      "example_task": "先用虚构数据搭建“客户—跟进记录—合同”三张关联台账。",
+      "conditions": "本条明确选择 2.0 无代码分支；部分商业插件需单独购买。",
+      "verified_sources": [
+        "https://github.com/nocobase/nocobase/blob/2.0/README.zh-CN.md",
+        "https://nocode.nocobase.com/"
+      ]
+    },
+    {
+      "repo": "frappe/erpnext",
+      "name": "ERPNext",
+      "category": "企业经营",
+      "summary": "统筹销售订单、采购、库存、项目和会计等企业流程。",
+      "url": "https://github.com/frappe/erpnext",
+      "stars": 42092,
+      "last_push_utc": "2026-12-11T23:39:05Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/frappe/erpnext",
+      "added_on": "2026-12-12",
+      "getting_started": "可看演示，落地需要实施",
+      "entry_url": "https://frappe.io/erpnext",
+      "setup_effort": "较高",
+      "example_task": "先演示一笔“销售订单—发货—收款”的业务流。",
+      "conditions": "适合有实施支持的团队；本地会计、税务和既有系统衔接要单独评估。",
+      "verified_sources": [
+        "https://github.com/frappe/erpnext/blob/develop/README.md"
+      ]
+    },
+    {
+      "repo": "infiniflow/ragflow",
+      "name": "RAGFlow",
+      "category": "法务",
+      "summary": "将合同、制度和历史材料整理成可检索、带出处的知识库。",
+      "url": "https://github.com/infiniflow/ragflow",
+      "stars": 95458,
+      "last_push_utc": "2026-12-12T04:33:37Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/infiniflow/ragflow",
+      "added_on": "2026-12-12",
+      "getting_started": "可体验云服务，自部署需要配置",
+      "entry_url": "https://cloud.ragflow.io",
+      "setup_effort": "较高",
+      "example_task": "用虚构合同测试“付款条件在哪里”，查看回答引用的原文片段。",
+      "conditions": "原项目建议自部署从 4 核 CPU、16 GB 内存、50 GB 可用磁盘起步，并配置所用模型。合同判断需核对原文和适用规定。",
+      "verified_sources": [
+        "https://github.com/infiniflow/ragflow/blob/main/README_zh.md"
+      ]
+    },
+    {
+      "repo": "docusealco/docuseal",
+      "name": "DocuSeal",
+      "category": "法务",
+      "summary": "制作 PDF 填写模板，组织多人填写和电子签署流程。",
+      "url": "https://github.com/docusealco/docuseal",
+      "stars": 19323,
+      "last_push_utc": "2026-12-07T10:46:52Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/docusealco/docuseal",
+      "added_on": "2026-12-12",
+      "getting_started": "可先看演示，支持托管和自部署",
+      "entry_url": "https://demo.docuseal.tech",
+      "setup_effort": "中等",
+      "example_task": "用样例 PDF 创建签署字段，演示经办人与对方依次填写。",
+      "conditions": "部分高级功能属于 Pro。正式合同的签署效力、身份核验和留痕要求，需按业务地区另行确认。",
+      "verified_sources": [
+        "https://github.com/docusealco/docuseal/blob/master/README.md"
+      ]
+    },
+    {
+      "repo": "presenton/presenton",
+      "name": "Presenton",
+      "category": "PPT 制作",
+      "summary": "从主题或文档生成演示稿，并导出可编辑的 PPTX。",
+      "url": "https://github.com/presenton/presenton",
+      "stars": 12261,
+      "last_push_utc": "2026-12-11T06:16:39Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/presenton/presenton",
+      "added_on": "2026-12-12",
+      "getting_started": "有 Windows 桌面版，需配置模型",
+      "entry_url": "https://presenton.ai/download",
+      "setup_effort": "中等",
+      "example_task": "先把经营汇报提纲生成 8 页 PPT，再回到 PowerPoint 调整品牌样式。",
+      "conditions": "按所选模型配置授权或接口；云端模型可能产生费用，也支持连接本地模型。导出后检查中文字体、图表和版式。",
+      "verified_sources": [
+        "https://github.com/presenton/presenton/blob/main/README.md"
+      ]
+    },
+    {
+      "repo": "pipipi-pikachu/PPTist",
+      "name": "PPTist",
+      "category": "PPT 制作",
+      "summary": "在浏览器中编辑演示稿，调整文字、图表和版式，导入或导出 PPTX。",
+      "url": "https://github.com/pipipi-pikachu/PPTist",
+      "stars": 9541,
+      "last_push_utc": "2026-12-04T12:51:46Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/pipipi-pikachu/PPTist",
+      "added_on": "2026-12-12",
+      "getting_started": "在线体验，中文说明",
+      "entry_url": "https://pipipi-pikachu.github.io/PPTist/",
+      "setup_effort": "较低",
+      "example_task": "打开在线编辑器，做一页“本月重点工作与下月计划”。",
+      "conditions": "官方说明 PPTX 导入、导出存在还原差异，复杂动画和样式要复核。",
+      "verified_sources": [
+        "https://github.com/pipipi-pikachu/PPTist/blob/master/README_zh.md"
+      ]
+    },
+    {
+      "repo": "toeverything/AFFiNE",
+      "name": "AFFiNE",
+      "category": "材料编写",
+      "summary": "将文档、白板和知识资料放在同一工作区，整理提纲、会议记录和方案草稿。",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "stars": 82810,
+      "last_push_utc": "2026-12-12T05:59:15Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/toeverything/AFFiNE",
+      "added_on": "2026-12-12",
+      "getting_started": "可用网页或桌面版",
+      "entry_url": "https://affine.pro/download",
+      "setup_effort": "较低至中等",
+      "example_task": "建立一个项目资料页，按“背景—目标—措施—预算—进度”组织方案。",
+      "conditions": "AI 写作是另选的付费能力；云服务、团队版和自托管条件按官方方案区分。",
+      "verified_sources": [
+        "https://github.com/toeverything/AFFiNE/blob/canary/README.md",
+        "https://affine.pro/pricing"
+      ]
+    },
+    {
+      "repo": "docmost/docmost",
+      "name": "Docmost",
+      "category": "材料编写",
+      "summary": "多人共同编写制度、操作说明、会议纪要，沉淀成团队知识库。",
+      "url": "https://github.com/docmost/docmost",
+      "stars": 22645,
+      "last_push_utc": "2026-12-11T19:11:57Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/docmost/docmost",
+      "added_on": "2026-12-12",
+      "getting_started": "团队部署或选用托管服务",
+      "entry_url": "https://docmost.com",
+      "setup_effort": "中等",
+      "example_task": "将一份制度草稿分给同事协作修改，利用评论和历史记录跟踪修订。",
+      "conditions": "AI 写作、模板、细粒度页面权限及 DOCX/PDF 导入等列在付费版本中；基础文档支持 Markdown、HTML 导出和打印 PDF。",
+      "verified_sources": [
+        "https://github.com/docmost/docmost/blob/main/README.md"
+      ]
+    },
+    {
+      "repo": "paperless-ngx/paperless-ngx",
+      "name": "Paperless-ngx",
+      "category": "材料编写",
+      "summary": "把扫描件、合同附件和往来资料做 OCR、分类与全文检索。",
+      "url": "https://github.com/paperless-ngx/paperless-ngx",
+      "stars": 49197,
+      "last_push_utc": "2026-12-12T00:37:00Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/paperless-ngx/paperless-ngx",
+      "added_on": "2026-12-12",
+      "getting_started": "需部署，可先用演示了解界面",
+      "entry_url": "https://demo.paperless-ngx.com",
+      "setup_effort": "中等至较高",
+      "example_task": "用样例扫描件体验搜索、分类和归档，方便以后写材料时找依据。",
+      "conditions": "重点是资料归档和检索；中文 OCR 需要另配语言包及识别语言。",
+      "verified_sources": [
+        "https://github.com/paperless-ngx/paperless-ngx/blob/dev/README.md",
+        "https://github.com/paperless-ngx/paperless-ngx/blob/dev/docs/configuration.md"
+      ]
+    },
+    {
+      "repo": "mifi/lossless-cut",
+      "name": "LosslessCut",
+      "category": "视频制作",
+      "summary": "快速截取、粗剪音视频，提取会议、采访或活动的重点片段。",
+      "url": "https://github.com/mifi/lossless-cut",
+      "stars": 46970,
+      "last_push_utc": "2026-12-09T15:07:02Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/mifi/lossless-cut",
+      "added_on": "2026-12-12",
+      "getting_started": "有 Windows 桌面版",
+      "entry_url": "https://github.com/mifi/lossless-cut/releases",
+      "setup_effort": "较低",
+      "example_task": "把一段活动录像中的精彩部分分段导出，供后续精剪。",
+      "conditions": "主要用于片段提取和粗剪；直接下载官方发布包免费，应用商店版本可收费。",
+      "verified_sources": [
+        "https://github.com/mifi/lossless-cut/blob/master/README.md"
+      ]
+    },
+    {
+      "repo": "jianchang512/pyvideotrans",
+      "name": "pyVideoTrans",
+      "category": "视频制作",
+      "summary": "为视频识别语音、生成或翻译字幕，并制作配音。",
+      "url": "https://github.com/jianchang512/pyvideotrans",
+      "stars": 20051,
+      "last_push_utc": "2026-12-11T08:26:20Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/jianchang512/pyvideotrans",
+      "added_on": "2026-12-12",
+      "getting_started": "提供 Windows 预打包版",
+      "entry_url": "https://github.com/jianchang512/pyvideotrans/releases",
+      "setup_effort": "中等",
+      "example_task": "先给一段产品介绍视频生成中文字幕，再校对名称、数字和时间轴。",
+      "conditions": "本地识别需要下载模型；在线翻译与配音的费用取决于所选服务。",
+      "verified_sources": [
+        "https://github.com/jianchang512/pyvideotrans/blob/main/README.md"
+      ]
+    },
+    {
+      "repo": "harry0703/MoneyPrinterTurbo",
+      "name": "MoneyPrinterTurbo",
+      "category": "视频制作",
+      "summary": "按主题或脚本组合素材、配音、字幕和配乐，生成短视频。",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "stars": 148845,
+      "last_push_utc": "2026-12-11T23:18:05Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/harry0703/MoneyPrinterTurbo",
+      "added_on": "2026-12-12",
+      "getting_started": "桌面版或部署，需配置服务",
+      "entry_url": "https://github.com/harry0703/MoneyPrinterTurbo/releases",
+      "setup_effort": "中等",
+      "example_task": "用已有宣传文案和自有素材生成一条 30 秒产品介绍初稿。",
+      "conditions": "所选大模型、素材或视频生成服务可能计费；发布前需检查成片内容和素材授权。",
+      "verified_sources": [
+        "https://github.com/harry0703/MoneyPrinterTurbo/blob/main/README.md"
+      ]
     }
+  ],
+  "updated_on": "2026-12-12",
+  "focus_areas": [
+    "营销",
+    "企业经营",
+    "法务",
+    "PPT 制作",
+    "材料编写",
+    "视频制作"
   ]
 }
-
