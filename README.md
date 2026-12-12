@@ -1,10 +1,47 @@
-# 热门 GitHub 项目收藏夹
+# 我的工作工具收藏夹
 
-收集值得了解的 GitHub 项目，用中文说明它们能做什么，方便随时回来看。
+围绕营销、企业经营、法务、PPT 制作、材料编写和视频制作，收集适合日常工作的 GitHub 项目。
 
 **整理日期：2026-12-12（北京时间）**
 
-## 项目清单
+## 先按工作任务找工具
+
+**本次新增 15 个项目，目前共收藏 25 个项目。**
+
+详细的试用、下载入口、使用条件和任务示例见 **[工作工具使用指南](WORK-TOOLS.md)**。
+
+| 工作任务 | 优先查看 | 对应工作 | 如何开始 |
+| --- | --- | --- | --- |
+| 营销 | yft-design；Marketing Skills | 活动海报、营销方案和文案 | 先试海报 Demo；技能资料再配合 AI 助手使用 |
+| 企业经营 | NocoBase 2；ERPNext | 客户/合同台账，销售、采购与库存 | 先看演示；确定业务流程后再部署 |
+| 法务 | RAGFlow；DocuSeal | 合同资料检索，PDF 填写与签署流程 | 用样例体验；正式使用前确认地区和流程要求 |
+| PPT 制作 | PPTist；Presenton | 在线改稿，或从提纲生成可编辑 PPTX | 先试 PPTist；自动生成时再配置模型 |
+| 材料编写 | AFFiNE；Docmost；Paperless-ngx | 组织草稿、多人协作、归档检索资料 | 个人先试 AFFiNE；团队和档案系统按需部署 |
+| 视频制作 | LosslessCut；pyVideoTrans；MoneyPrinterTurbo | 提取片段、字幕配音、短视频初稿 | 先用桌面工具处理一段短视频 |
+
+## 本次新增的工作工具
+
+| 工作任务 | 项目 | 能做什么 | 上手方式 |
+| --- | --- | --- | --- |
+| 营销 | [yft-design](https://github.com/dromara/yft-design) | 制作活动海报、产品宣传图、公众号与视频封面。 | 在线体验，中文介绍 |
+| 营销 | [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | 为 AI 助手提供营销策划、文案、内容策略、竞品研究等工作方法。 | 技能资料，需配合 AI 助手 |
+| 营销 | [Postiz](https://github.com/gitroomhq/postiz-app) | 管理社交内容日历、安排发布、查看效果并进行团队协作。 | 托管服务或自行部署 |
+| 企业经营 | [NocoBase 2（无代码版）](https://github.com/nocobase/nocobase/tree/2.0) | 通过配置表单、数据表和流程，搭建客户、项目及合同台账。 | 先看演示，正式使用需部署和配置 |
+| 企业经营 | [ERPNext](https://github.com/frappe/erpnext) | 统筹销售订单、采购、库存、项目和会计等企业流程。 | 可看演示，落地需要实施 |
+| 法务 | [RAGFlow](https://github.com/infiniflow/ragflow) | 将合同、制度和历史材料整理成可检索、带出处的知识库。 | 可体验云服务，自部署需要配置 |
+| 法务 | [DocuSeal](https://github.com/docusealco/docuseal) | 制作 PDF 填写模板，组织多人填写和电子签署流程。 | 可先看演示，支持托管和自部署 |
+| PPT 制作 | [Presenton](https://github.com/presenton/presenton) | 从主题或文档生成演示稿，并导出可编辑的 PPTX。 | 有 Windows 桌面版，需配置模型 |
+| PPT 制作 | [PPTist](https://github.com/pipipi-pikachu/PPTist) | 在浏览器中编辑演示稿，调整文字、图表和版式，导入或导出 PPTX。 | 在线体验，中文说明 |
+| 材料编写 | [AFFiNE](https://github.com/toeverything/AFFiNE) | 将文档、白板和知识资料放在同一工作区，整理提纲、会议记录和方案草稿。 | 可用网页或桌面版 |
+| 材料编写 | [Docmost](https://github.com/docmost/docmost) | 多人共同编写制度、操作说明、会议纪要，沉淀成团队知识库。 | 团队部署或选用托管服务 |
+| 材料编写 | [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | 把扫描件、合同附件和往来资料做 OCR、分类与全文检索。 | 需部署，可先用演示了解界面 |
+| 视频制作 | [LosslessCut](https://github.com/mifi/lossless-cut) | 快速截取、粗剪音视频，提取会议、采访或活动的重点片段。 | 有 Windows 桌面版 |
+| 视频制作 | [pyVideoTrans](https://github.com/jianchang512/pyvideotrans) | 为视频识别语音、生成或翻译字幕，并制作配音。 | 提供 Windows 预打包版 |
+| 视频制作 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 按主题或脚本组合素材、配音、字幕和配乐，生成短视频。 | 桌面版或部署，需配置服务 |
+
+法务部分先收录合同资料检索和签署流程工具；法规资料类项目按业务适用地区另选。各工具的收费和配置条件已写在[使用指南](WORK-TOOLS.md)中。
+
+## 通用项目（最初收藏的 10 个）
 
 本次选取累计关注度较高的实用工具、学习资源和 AI 项目。排列顺序按用途组织，Star 数是查询时的累计收藏量，会随时间变化。
 
@@ -35,7 +72,7 @@
 - 想让我继续解释时，直接说：“用简单的话介绍这个项目”，并附上项目链接。
 - 想扩充收藏夹时，直接说：“再添加 5 个适合新手的项目”。
 
-## 数据来源与更新
+## 通用项目的数据来源与更新
 
 项目用途、Star 数和维护状态通过各项目的 GitHub 官方仓库 API 核对；本次查询的 10 个项目均未归档。维护状态和累计 Star 用于辅助筛选。
 
