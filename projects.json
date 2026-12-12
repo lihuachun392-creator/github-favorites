@@ -1,0 +1,108 @@
+{
+  "collected_on": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "selection": "累计关注度、维护状态与用途综合筛选，按用途排序",
+  "projects": [
+    {
+      "repo": "krahets/hello-algo",
+      "category": "入门学习",
+      "summary": "用动画和图解学习数据结构与算法，支持中文。",
+      "url": "https://github.com/krahets/hello-algo",
+      "stars": 133255,
+      "last_push_utc": "2026-12-01T20:38:13Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/krahets/hello-algo"
+    },
+    {
+      "repo": "freeCodeCamp/freeCodeCamp",
+      "category": "入门学习",
+      "summary": "免费的编程、数学与计算机科学课程。",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "stars": 460185,
+      "last_push_utc": "2026-12-12T03:15:21Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/freeCodeCamp/freeCodeCamp"
+    },
+    {
+      "repo": "n8n-io/n8n",
+      "category": "自动化",
+      "summary": "通过可视化流程连接不同应用，处理重复工作，也能组合 AI 功能。",
+      "url": "https://github.com/n8n-io/n8n",
+      "stars": 213893,
+      "last_push_utc": "2026-12-12T02:49:11Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/n8n-io/n8n"
+    },
+    {
+      "repo": "microsoft/markitdown",
+      "category": "文档处理",
+      "summary": "把文件和办公文档转换成 Markdown，方便阅读、整理和后续处理。",
+      "url": "https://github.com/microsoft/markitdown",
+      "stars": 201040,
+      "last_push_utc": "2026-12-03T04:59:30Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/microsoft/markitdown"
+    },
+    {
+      "repo": "langgenius/dify",
+      "category": "AI 应用",
+      "summary": "搭建 AI 工作流、知识库问答和智能体应用。",
+      "url": "https://github.com/langgenius/dify",
+      "stars": 162878,
+      "last_push_utc": "2026-12-12T04:55:12Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/langgenius/dify"
+    },
+    {
+      "repo": "ollama/ollama",
+      "category": "AI 工具",
+      "summary": "运行和管理大语言模型，适合探索本地 AI。",
+      "url": "https://github.com/ollama/ollama",
+      "stars": 189908,
+      "last_push_utc": "2026-12-11T23:08:17Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/ollama/ollama"
+    },
+    {
+      "repo": "open-webui/open-webui",
+      "category": "AI 工具",
+      "summary": "为 Ollama、OpenAI 兼容接口等提供友好的 AI 聊天界面。",
+      "url": "https://github.com/open-webui/open-webui",
+      "stars": 160858,
+      "last_push_utc": "2026-12-12T04:50:24Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/open-webui/open-webui"
+    },
+    {
+      "repo": "Comfy-Org/ComfyUI",
+      "category": "图像生成",
+      "summary": "用节点连接的方式搭建扩散模型的图像生成工作流。",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "stars": 150947,
+      "last_push_utc": "2026-12-12T02:25:34Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/Comfy-Org/ComfyUI"
+    },
+    {
+      "repo": "openai/skills",
+      "category": "AI 编程",
+      "summary": "OpenAI 提供的 Codex 技能目录，用于了解和扩展编程助手的能力。",
+      "url": "https://github.com/openai/skills",
+      "stars": 29454,
+      "last_push_utc": "2026-10-28T17:31:41Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/openai/skills"
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "category": "AI 编程",
+      "summary": "让 AI 编程助手使用 Chrome 开发者工具来检查和调试网页。",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "stars": 63432,
+      "last_push_utc": "2026-12-11T17:44:21Z",
+      "archived": false,
+      "source_api": "https://api.github.com/repos/ChromeDevTools/chrome-devtools-mcp"
+    }
+  ]
+}
+
